@@ -30,8 +30,8 @@ Check out my latest creation—a modern, professional portfolio featuring real-t
 ---
 
 ### 📊 GitHub Stats
-![Shashikant's GitHub stats](https://github-readme-stats.vercel.app/api?username=Shashikant-codes&show_icons=true&theme=transparent)
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Shashikant-codes&layout=compact&theme=transparent)
+![Shashikant's GitHub stats](https://github-readme-stats-alpha.vercel.app/api?username=Shashikant-codes&show_icons=true&theme=transparent)
+![Most Used Languages](https://github-readme-stats-alpha.vercel.app/api/top-langs/?username=Shashikant-codes&layout=compact&theme=transparent)
 
 ---
 
